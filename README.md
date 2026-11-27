@@ -2,7 +2,7 @@
   <img width="100%" src="./banner-nexstock.jpeg" alt="NEXSTOCK - Solução de Gestão e Controle de Estoque para Pequenos Negócios" />
 </div>
 
-# NEXSTOCK
+
 
 ## Nosso Propósito
 
