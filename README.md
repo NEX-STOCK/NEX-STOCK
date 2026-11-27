@@ -22,15 +22,10 @@ Se até estruturas enormes sofrem quando o controle de estoque falha, o quanto i
 
 ---
 
-## Nossa História: Começo, Meio e Fim
+## Nossa História
 
-### Começo
-Tudo começou com uma inquietação real: trabalhar no dia a dia de uma farmácia e perceber como um sistema de estoque mal resolvido atrapalha filas, conferências e decisões — mesmo quando existe estrutura de grande empresa por trás. Dali surgiu a pergunta: *por que o controle de estoque costuma ser tão difícil justamente para quem mais precisa de clareza?*
-
-### Meio
+Tudo começou com uma inquietação real: trabalhar no dia a dia de uma farmácia e perceber como um sistema de estoque mal resolvido atrapalha filas, conferências e decisões — mesmo quando existe estrutura de grande empresa por trás. Dali surgiu a pergunta: *por que o controle de estoque costuma ser tão difícil justamente para quem mais precisa de clareza?
 Com essa vivência na cabeça e o desejo de ajudar pequenos negócios, o grupo se reuniu para tirar a ideia do papel. Houve trocas, testes, ajustes de layout e escolhas pensadas para tornar a interface leve, intuitiva e útil de verdade para quem opera o estoque no dia a dia.
-
-### Fim (e Novo Começo)
 O resultado é o **NEXSTOCK**: a materialização de um sonho construído em equipe para provar que tecnologia boa é aquela que simplifica a vida das pessoas. Mais do que um projeto entregue, ele representa o começo de um caminho focado em criar soluções humanas, acessíveis e transformadoras para pequenos empreendedores.
 
 ---
@@ -59,8 +54,8 @@ Utilizamos cada uma dessas tecnologias para construir uma aplicação web leve, 
 
 Este projeto foi construído em equipe, somando dedicação, ideias e colaboração:
 
-* **hctorres08-png** — [github.com/hctorres08-png](https://github.com/hctorres08-png)
-* **GiuliaCoelho01** — [github.com/GiuliaCoelho01](https://github.com/GiuliaCoelho01)
-* **GustaMarinho01** — [github.com/GustaMarinho01](https://github.com/GustaMarinho01)
-* **gabrielaraujozelinho-ui** — [github.com/gabrielaraujozelinho-ui](https://github.com/gabrielaraujozelinho-ui)
-* **allanaaccorsi** — [github.com/allanaaccorsi](https://github.com/allanaaccorsi)
+* **Henry Carlos** — [github.com/hctorres08-png](https://github.com/hctorres08-png)
+* **Giulia Coelho** — [github.com/GiuliaCoelho01](https://github.com/GiuliaCoelho01)
+* **Gustavo Marinho** — [github.com/GustaMarinho01](https://github.com/GustaMarinho01)
+* **Gabriel Araujo** — [github.com/gabrielaraujozelinho-ui](https://github.com/gabrielaraujozelinho-ui)
+* **allana Accorsi** — [github.com/allanaaccorsi](https://github.com/allanaaccorsi)
